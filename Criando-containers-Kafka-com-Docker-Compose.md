@@ -2,7 +2,7 @@
 
 Para criação do container Kafka é necessário seguir os passos abaixo:
 1. Dentro do explorer, procurar o caminho \\wsl$
-2. Entrar na pasta Ubuntu/home/<user>/ e criar uma pasta chamada kafka
+2. Entrar na pasta Ubuntu/home/'user'/ e criar uma pasta chamada kafka
 3. Salvar o arquivo "docker-compose-kafka.yml" dentro da pasta kafka criada no passo 2 e renomear para `docker-compose.yml`
 4. Iniciar o terminal Ubuntu e ir até o diretório criado: `cd kafka/`
 5. Para o Docker baixar as imagens e iniciar a instalação dos containers Kafka, é necessário digitar o comando: `docker compose up -d`
