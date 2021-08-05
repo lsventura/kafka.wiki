@@ -54,11 +54,7 @@ Após a instalação:
 
         producer = KafkaProducer(bootstrap_servers='localhost:9092')
 
-        for e in range(1000):
+        producer.send('teste_leo', b'teste envio')
 
-             data = {'number' : e}
-
-             producer.send('teste_leo', value=data)
-
-Deixe as duas aplicações abertas na sua máquina, e rode o código acima, verá mensagens de 0 a 1000 no terminal, que são as mensagens enviadas pelo producer.
+Deixe as duas aplicações abertas na sua máquina, e rode o código acima, verá a mensagem "teste envio", que é a mensagem enviada pelo producer.
     
