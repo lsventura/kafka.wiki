@@ -57,4 +57,12 @@ Após a instalação:
         producer.send('teste_leo', b'teste envio')
 
 Deixe as duas aplicações abertas na sua máquina, e rode o código acima, verá a mensagem "teste envio", que é a mensagem enviada pelo producer.
+
+### Resumo
+
+Producer - Produtor dos dados
+Consumer - Consumidor dos dados
+Tópico - Local onde escreve os dados
+Group - Grupo de consulta dos dados (para armazenar o offset)
+Offset - Index de "onde parou a consulta dos dados" para ler à partir daí
     
