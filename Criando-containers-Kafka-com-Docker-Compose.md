@@ -41,14 +41,24 @@ Caso precise zerar o offset, deve-se utilizar o comando: `kafka-consumer-groups 
 
 ## Kafka no Python
 
+
 Para ler e enviar dados do Kafka pelo Python, é necessário instalar uma biblioteca do kafka, para isso abre o terminal e digite: `pip3 install kafka-python`
 
+###  Producer
 Após a instalação:
 1. Abra o Python
 2. No terminal entre no grupo de consumidor do tópico `teste_leo`
 3. Escreva o código python abaixo:
-    producer = KafkaProducer(bootstrap_servers='localhost:9092')
-    for e in range(1000):
-        data = {'number' : e}
-        producer.send('teste_leo', value=data)
+
+        from kafka import KafkaProducer
+
+        producer = KafkaProducer(bootstrap_servers='localhost:9092')
+
+        for e in range(1000):
+
+             data = {'number' : e}
+
+             producer.send('teste_leo', value=data)
+
+Deixe as duas aplicações abertas na sua máquina, e rode o código acima, verá mensagens de 0 a 1000 no terminal, que são as mensagens enviadas pelo producer.
     
